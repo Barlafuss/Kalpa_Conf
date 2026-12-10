@@ -131,8 +131,8 @@ alias Fpakupdate='flatpak update'
 alias Display='feh -d -F -S filename .'
 alias SShow='feh -d -F -S filename -D 2'
 # RCLONE running in distrobox
-alias Bup2GD='rclone copy Google_Drive --include-from Google_Drive/include.txt  --copy-links --log-file Google_Drive/Log.log -v GDrive: && tail -n 30 ~/Google_Drive/Log.log'
-alias BupfGD='rclone copy GDrive: Google_Drive --include-from Google_Drive/include.txt  --copy-links --log-file Google_Drive/Log.log -v && tail -n 30 ~/Google_Drive/Log.log'
+alias Bup2GD='$HOME/bin/Backup_2GDrive.sh'
+alias BupfGD='$HOME/bin/Backup_fromGDrive.sh'
 # Bottles
 alias OLV='flatpak run --command=bottles-cli com.usebottles.bottles run -b WinAPPLY -p OutlookViewer > /dev/null 2>&1'
 alias mostra='chafa -f kitty '
